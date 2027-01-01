@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Sentracom",
+  "short_name": "Sentracom",
+  "description": "Kelola toko komputer paling sibuk di Jajag.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#12305e",
+  "theme_color": "#12305e",
+  "categories": ["games"],
+  "icons": [
+    { "src": "ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-penuh-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
